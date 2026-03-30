@@ -1,0 +1,105 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# React Native
+.expo/
+.expo-shared/
+mobile/.gradle-project-cache/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+*.log
+
+# Android
+android/app/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/.idea/
+mobile/.idea/
+mobile/dist-ios-export/
+mobile/export-ios/
+*.iml
+.gradle
+
+# iOS
+ios/Pods/
+ios/build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+ios/.xcode.env.local
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
+
+# Local captures and device dumps
+/android-*.png
+/android-*.jpg
+/app-*.png
+/app-*.jpg
+/home-*.png
+/home-*.jpg
+/live-*.png
+/live-*.jpg
+/login.png
+/tab*.png
+/tab*.jpg
+/tmp-*.png
+/tmp-*.jpg
+/ui-*.png
+/ui-*.jpg
+/window_dump.xml
+/mobile-ui-dump.xml
+/appscreen.png
+/appscreen.jpg
+/mobile/screen.png
+
+# Local storage snapshots
+/*.db
+/*.b64
+
+# Personal workspace artifacts
+/attached_assets/
+/app-prefs.xml
